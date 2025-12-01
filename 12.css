@@ -1,0 +1,15 @@
+body{
+    padding:20px;
+    background-color: aqua;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: none;
+    line-height: 1.5rem;
+}
+.acc{
+    background-color: aliceblue;
+    padding:3px,10px;
+    margin-bottom:16px;
+    border-radius:4px;
+}
+.que{    
+}
